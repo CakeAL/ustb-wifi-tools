@@ -1,5 +1,9 @@
 # USTB Wifi Tools 贝壳校园网实用工具
 
+## Notification
+
+你应该去看重构的新版本[CampNetLens](https://github.com/CakeAL/camp-net-lens)，这个项目已经不再维护了。
+
 ## 简介
 
 使用 Tauri 构建的跨平台 APP，前端使用 Vue + NaiveUI，后端使用 Rust。\
